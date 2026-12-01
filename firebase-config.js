@@ -1,7 +1,7 @@
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyB6Z0n-iuQ2B52ybc9Nla-6N77tcyNYO1k",
-  authDomain: "lspd-internes-handbuch-by-mike.vercel.app",
+  authDomain: "lspd-internes-handbuch-by-mike-v2.vercel.app",
   projectId: "lulu-48444",
   storageBucket: "lulu-48444.firebasestorage.app",
   messagingSenderId: "675107417127",
